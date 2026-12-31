@@ -86,7 +86,7 @@ layers:
   - ←
   - ↓
   - →
-  - '&bl BL_INC'
+  - ''
   - VOLUME UP
   - +
   - '4'
@@ -97,8 +97,8 @@ layers:
   - {t: ▽, type: trans}
   - '['
   - ']'
-  - '&bl BL_CYCLE'
-  - '&bl BL_DEC'
+  - RGB EFR
+  - RGB EFF
   - VOLUME DOWN
   - '*'
   - '1'
