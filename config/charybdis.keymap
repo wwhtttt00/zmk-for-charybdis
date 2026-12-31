@@ -22,19 +22,30 @@
 &kp TAB    &kp Q   &kp W   &kp E             &kp R             &kp T             &kp Y      &kp U      &kp I   &kp O      &kp P       &kp SQT
 &kp CAPS   &kp A   &kp S   &kp D             &kp F             &kp G             &kp H      &kp J      &kp K   &kp L      &kp SEMI    &kp SLASH
 &kp LSHFT  &kp Z   &kp X   &kp C             &kp V             &kp EQUAL         &kp B      &kp N      &kp M   &kp COMMA  &kp PERIOD  &kp RSHFT
-                           &kp LANG_HANGEUL  &kp LALT          &lt 1 LEFT_WIN    &kp RWIN   &mkp RCLK
+                           &kp LANG_HANGEUL  &kp LALT          &lt 2 LEFT_WIN    &kp RWIN   &mkp RCLK
                                              &kp LEFT_CONTROL  &kp SPACE         &mkp LCLK
             >;
         };
 
-        layer1 {
+        Sub {
             bindings = <
-&kp ESC          &kp F1    &kp F2    &kp F3           &kp F4           &kp F5               &kp F6    &kp F7  &kp F8  &kp F9  &kp F10        &kp DEL
-&kp LGUI         &trans    &kp UP    &trans           &kp F11          &kp F12              &trans    &kp N7  &kp N8  &kp N9  &kp LS(UNDER)  &kp EQUAL
-&kp PRINTSCREEN  &kp LEFT  &kp DOWN  &kp RIGHT        &none            &kp C_VOLUME_UP      &kp PLUS  &kp N4  &kp N5  &kp N6  &kp MINUS      &kp BSLH
-&trans           &kp LBKT  &kp RBKT  &rgb_ug RGB_EFR  &rgb_ug RGB_EFF  &kp C_VOLUME_DOWN    &kp STAR  &kp N1  &kp N2  &kp N3  &kp FSLH       &kp DOT
-                                     &kp LANGUAGE_2   &kp PG_UP        &none                &kp HOME  &trans
-                                                      &kp PG_DN        &kp ENTER            &kp END
+&kp ESC          &kp F1    &kp F2    &kp F3          &kp F4           &kp F5               &kp F6    &kp F7  &kp F8  &kp F9  &kp F10        &kp DEL
+&kp LGUI         &trans    &kp UP    &trans          &rgb_ug RGB_BRI  &kp F11              &kp F12   &kp N7  &kp N8  &kp N9  &kp LS(UNDER)  &kp EQUAL
+&kp PRINTSCREEN  &kp LEFT  &kp DOWN  &kp RIGHT       &none            &kp C_VOLUME_UP      &kp PLUS  &kp N4  &kp N5  &kp N6  &kp MINUS      &kp BSLH
+&trans           &kp LBKT  &kp RBKT  &none           &none            &kp C_VOLUME_DOWN    &kp STAR  &kp N1  &kp N2  &kp N3  &kp FSLH       &kp DOT
+                                     &kp LANGUAGE_2  &kp PG_UP        &none                &kp HOME  &trans
+                                                     &kp PG_DN        &kp ENTER            &kp END
+            >;
+        };
+
+        RGB {
+            bindings = <
+&kt ESCAPE  &trans           &trans           &trans           &trans           &rgb_ug RGB_SPI    &trans  &trans  &trans  &trans  &trans  &rgb_ug RGB_TOG
+&trans      &trans           &rgb_ug RGB_BRI  &trans           &trans           &rgb_ug RGB_SPD    &trans  &trans  &trans  &trans  &trans  &trans
+&trans      &rgb_ug RGB_EFR  &rgb_ug RGB_BRD  &rgb_ug RGB_EFF  &rgb_ug RGB_SAI  &rgb_ug RGB_HUI    &trans  &trans  &trans  &trans  &trans  &trans
+&trans      &trans           &trans           &trans           &rgb_ug RGB_SAD  &rgb_ug RGB_HUD    &trans  &trans  &trans  &trans  &trans  &trans
+                                              &trans           &trans           &trans             &trans  &trans
+                                                               &trans           &trans             &trans
             >;
         };
     };
