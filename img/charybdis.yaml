@@ -51,7 +51,7 @@ layers:
   - RSHFT
   - LANG HANGEUL
   - Alt
-  - {t: layer1, h: toggle}
+  - {t: LEFT WIN, h: layer1}
   - RWIN
   - '&mkp RCLK'
   - Ctrl
@@ -86,7 +86,7 @@ layers:
   - ←
   - ↓
   - →
-  - {t: ▽, type: trans}
+  - '&bl BL_INC'
   - VOLUME UP
   - +
   - '4'
@@ -98,7 +98,7 @@ layers:
   - '['
   - ']'
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&bl BL_DEC'
   - VOLUME DOWN
   - '*'
   - '1'
@@ -108,7 +108,7 @@ layers:
   - .
   - LANGUAGE 2
   - PgUp
-  - {t: ▽, type: trans}
+  - {t: '&bl BL_CYCLE', type: held}
   - Home
   - {t: ▽, type: trans}
   - PgDn
