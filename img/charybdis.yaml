@@ -51,13 +51,13 @@ layers:
   - RSHFT
   - LANG HANGEUL
   - Alt
-  - {t: LEFT WIN, h: layer1}
+  - {t: LEFT WIN, h: RGB}
   - RWIN
   - '&mkp RCLK'
   - Ctrl
   - Space
   - '&mkp LCLK'
-  layer1:
+  Sub:
   - ESC
   - F1
   - F2
@@ -74,9 +74,9 @@ layers:
   - {t: ▽, type: trans}
   - ↑
   - {t: ▽, type: trans}
+  - RGB BRI
   - F11
   - F12
-  - {t: ▽, type: trans}
   - '7'
   - '8'
   - '9'
@@ -97,8 +97,8 @@ layers:
   - {t: ▽, type: trans}
   - '['
   - ']'
-  - RGB EFR
-  - RGB EFF
+  - ''
+  - ''
   - VOLUME DOWN
   - '*'
   - '1'
@@ -108,9 +108,66 @@ layers:
   - .
   - LANGUAGE 2
   - PgUp
-  - {type: held}
+  - ''
   - Home
   - {t: ▽, type: trans}
   - PgDn
   - Enter
   - End
+  RGB:
+  - {t: ESC, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB SPI
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB TOG
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB BRI
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB SPD
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB EFR
+  - RGB BRD
+  - RGB EFF
+  - RGB SAI
+  - RGB HUI
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RGB SAD
+  - RGB HUD
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
