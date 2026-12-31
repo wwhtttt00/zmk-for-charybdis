@@ -21,7 +21,7 @@
 &kp TAB    &kp Q   &kp W   &kp E      &kp R             &kp T        &kp Y          &kp U      &kp I   &kp O      &kp P       &kp SQT
 &kp CAPS   &kp A   &kp S   &kp D      &kp F             &kp G        &kp H          &kp J      &kp K   &kp L      &kp SEMI    &kp SLASH
 &kp LSHFT  &kp Z   &kp X   &kp C      &kp V             &kp EQUAL    &kp B          &kp N      &kp M   &kp COMMA  &kp PERIOD  &kp RIGHT_SHIFT
-                           &kp LANG1  &kp LEFT_ALT      &to 1        &kp RIGHT_WIN  &mkp RCLK
+                           &kp LANG1  &kp LEFT_ALT      &tog 1       &kp RIGHT_WIN  &mkp RCLK
                                       &kp LEFT_CONTROL  &kp SPACE    &mkp LCLK
             >;
         };
