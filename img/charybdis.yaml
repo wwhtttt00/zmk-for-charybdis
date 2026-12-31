@@ -51,7 +51,7 @@ layers:
   - RSHFT
   - LANG HANGEUL
   - Alt
-  - {t: LEFT WIN, h: RGB}
+  - {t: LEFT WIN, h: Sub}
   - RWIN
   - '&mkp RCLK'
   - Ctrl
@@ -94,7 +94,7 @@ layers:
   - '6'
   - '-'
   - BSLH
-  - {t: ▽, type: trans}
+  - {t: RGB, h: toggle}
   - '['
   - ']'
   - ''
@@ -108,14 +108,14 @@ layers:
   - .
   - LANGUAGE 2
   - PgUp
-  - ''
+  - {type: held}
   - Home
   - {t: ▽, type: trans}
   - PgDn
   - Enter
   - End
   RGB:
-  - {t: ESC, h: toggle}
+  - {t: Base, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -165,7 +165,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
