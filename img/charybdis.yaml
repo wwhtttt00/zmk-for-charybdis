@@ -97,7 +97,7 @@ layers:
   - {t: ▽, type: trans}
   - '['
   - ']'
-  - {t: ▽, type: trans}
+  - '&bl BL_CYCLE'
   - '&bl BL_DEC'
   - VOLUME DOWN
   - '*'
@@ -108,7 +108,7 @@ layers:
   - .
   - LANGUAGE 2
   - PgUp
-  - {t: '&bl BL_CYCLE', type: held}
+  - {type: held}
   - Home
   - {t: ▽, type: trans}
   - PgDn
